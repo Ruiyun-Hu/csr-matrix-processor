@@ -32,3 +32,40 @@ of transformation instructions until they match.
 
 ## Project Structure
 
+csr-matrix-engine/
+├── src/
+│ ├── main.c # program entry point
+│ ├── csr_matrix.c # core CSR construction & memory management
+│ ├── csr_operations.c # matrix manipulation operations
+│ └── csr_utils.c # helper and utility functions
+│
+├── include/
+│ └── csr_matrix.h # struct definitions and function prototypes
+│
+├── Makefile # build configuration
+├── README.md # project documentation
+└── docs/
+└── sample_input.txt # example input
+
+## How to Compile
+
+Build the project using:
+
+make
+
+Run the program:
+
+./csr
+
+## Key Concepts Demonstrated
+
+- Sparse data structures
+- Pointer arithmetic
+- Dynamic array resizing
+- CSR internal invariants
+- Instruction parsing and execution engine
+
+## Author
+
+Ruiyun Hu  
+University of Melbourne
