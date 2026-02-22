@@ -32,20 +32,14 @@ of transformation instructions until they match.
 
 ## Project Structure
 
-csr-matrix-engine/
-├── src/
-│ ├── main.c # program entry point
-│ ├── csr_matrix.c # core CSR construction & memory management
-│ ├── csr_operations.c # matrix manipulation operations
-│ └── csr_utils.c # helper and utility functions
-│
-├── include/
-│ └── csr_matrix.h # struct definitions and function prototypes
-│
-├── Makefile # build configuration
-├── README.md # project documentation
-└── docs/
-└── sample_input.txt # example input
+src/
+main.c
+csr_matrix.c
+csr_operations.c
+csr_utils.c
+
+include/
+csr_matrix.h
 
 ## How to Compile
 
